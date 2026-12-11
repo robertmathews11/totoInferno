@@ -1,0 +1,138 @@
+# ------------------------------------------------
+# CITATION.cff file created with {cffr} R package
+# See also: https://docs.ropensci.org/cffr/
+# ------------------------------------------------
+ 
+cff-version: 1.2.0
+message: 'To cite package "totoInferno" in publications use:'
+type: software
+license: MIT
+title: 'totoInferno: Refine Temporal Gene Expression into Sharp Clusters'
+version: 1.0.0
+abstract: This package uses multiple methods of hierarchical clustering and filter
+  in order to take circadian gene measurements and output sharp clusters for further
+  analysis.
+authors:
+- family-names: Mathews
+  given-names: Robert
+  email: robertmathews11@outlook.com
+  orcid: https://orcid.org/0009-0001-8937-1451
+repository-code: https://github.com/robertmathews11/totoInferno
+url: https://github.com/robertmathews11/totoInferno
+contact:
+- family-names: Mathews
+  given-names: Robert
+  email: robertmathews11@outlook.com
+  orcid: https://orcid.org/0009-0001-8937-1451
+references:
+- type: software
+  title: 'cluster: "Finding Groups in Data": Cluster Analysis Extended Rousseeuw et
+    al.'
+  notes: Imports
+  url: https://svn.r-project.org/R-packages/trunk/cluster/
+  repository: https://CRAN.R-project.org/package=cluster
+  authors:
+  - family-names: Maechler
+    given-names: Martin
+    email: maechler@stat.math.ethz.ch
+    orcid: https://orcid.org/0000-0002-8685-9910
+  - family-names: Rousseeuw
+    given-names: Peter
+    email: peter.rousseeuw@kuleuven.be
+    orcid: https://orcid.org/0000-0002-3807-5353
+  - family-names: Struyf
+    given-names: Anja
+  - family-names: Hubert
+    given-names: Mia
+    email: Mia.Hubert@uia.ua.ac.be
+    orcid: https://orcid.org/0000-0001-6398-4850
+  year: '2026'
+  doi: 10.32614/CRAN.package.cluster
+- type: software
+  title: 'dplyr: A Grammar of Data Manipulation'
+  notes: Imports
+  url: https://dplyr.tidyverse.org
+  repository: https://CRAN.R-project.org/package=dplyr
+  authors:
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+    orcid: https://orcid.org/0000-0003-4757-117X
+  - family-names: François
+    given-names: Romain
+    orcid: https://orcid.org/0000-0002-2444-4226
+  - family-names: Henry
+    given-names: Lionel
+  - family-names: Müller
+    given-names: Kirill
+    orcid: https://orcid.org/0000-0002-1416-3412
+  - family-names: Vaughan
+    given-names: Davis
+    email: davis@posit.co
+    orcid: https://orcid.org/0000-0003-4777-038X
+  year: '2026'
+  doi: 10.32614/CRAN.package.dplyr
+- type: software
+  title: 'magrittr: A Forward-Pipe Operator for R'
+  notes: Imports
+  url: https://magrittr.tidyverse.org
+  repository: https://CRAN.R-project.org/package=magrittr
+  authors:
+  - family-names: Bache
+    given-names: Stefan Milton
+    email: stefan@stefanbache.dk
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+  year: '2026'
+  doi: 10.32614/CRAN.package.magrittr
+- type: software
+  title: 'rlang: Functions for Base Types and Core R and ''Tidyverse'' Features'
+  notes: Imports
+  url: https://rlang.r-lib.org
+  repository: https://CRAN.R-project.org/package=rlang
+  authors:
+  - family-names: Henry
+    given-names: Lionel
+    email: lionel@posit.co
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+  year: '2026'
+  doi: 10.32614/CRAN.package.rlang
+- type: software
+  title: 'R: A Language and Environment for Statistical Computing'
+  notes: Imports
+  authors:
+  - name: R Core Team
+  institution:
+    name: R Foundation for Statistical Computing
+    address: Vienna, Austria
+  year: '2025'
+- type: software
+  title: 'purrr: Functional Programming Tools'
+  notes: Imports
+  url: https://purrr.tidyverse.org/
+  repository: https://CRAN.R-project.org/package=purrr
+  authors:
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+    orcid: https://orcid.org/0000-0003-4757-117X
+  - family-names: Henry
+    given-names: Lionel
+    email: lionel@posit.co
+  year: '2026'
+  doi: 10.32614/CRAN.package.purrr
+- type: software
+  title: 'fastcluster: Fast Hierarchical Clustering Routines for R and ''Python'''
+  notes: Imports
+  url: https://danifold.net/fastcluster.html
+  repository: https://CRAN.R-project.org/package=fastcluster
+  authors:
+  - family-names: Müllner
+    given-names: Daniel
+    email: daniel@danifold.net
+  year: '2025'
+  doi: 10.32614/CRAN.package.fastcluster
+

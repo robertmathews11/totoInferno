@@ -1,0 +1,8 @@
+bibentry(
+  bibtype = "Manual",
+  title   = "totoInferno: Cluster Filtering of Weakly Correlated Peripheral Genes",
+  author  = person("Robert", "Mathews", comment = c(ORCID = "0009-0001-8937-1451")),
+  year    = 2026,
+  doi     = "10.5281/zenodo.25105702",
+  url     = "https://github.com/robertmathews11/totoInferno"
+)
