@@ -137,7 +137,7 @@ calculate_cluster_var <- function(
 
     ev_res <- eigen(crossprod(t(scale(t(pickGenes)))) / (ncol(pickGenes) - 1),
                         symmetric = TRUE, only.values = TRUE)$values
-    ev_res <- (ev_res / sum(ev_res))[1:5]
+    ev_res <- (ev_res / sum(ev_res))[1]
 
     clusterInfo <- list( # Combine for graphing
       Var  = mean(clusterVar),
