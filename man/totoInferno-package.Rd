@@ -17,11 +17,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Robert Mathews \email{robertmathews11@outlook.com}
+\strong{Maintainer}: Robert Mathews \email{robertmathews11@outlook.com} (\href{https://orcid.org/0009-0001-8937-1451}{ORCID})
 
 Authors:
 \itemize{
-  \item Robert Mathews \email{robertmathews11@outlook.com}
+  \item Robert Mathews \email{robertmathews11@outlook.com} (\href{https://orcid.org/0009-0001-8937-1451}{ORCID})
 }
 
 }
