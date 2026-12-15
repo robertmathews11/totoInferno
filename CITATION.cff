@@ -9,6 +9,7 @@ type: software
 license: MIT
 title: 'totoInferno: Refine Temporal Gene Expression into Sharp Clusters'
 version: 1.0.0
+doi: 10.5281/zenodo.25105702
 abstract: This package uses multiple methods of hierarchical clustering and filter
   in order to take circadian gene measurements and output sharp clusters for further
   analysis.
@@ -17,6 +18,20 @@ authors:
   given-names: Robert
   email: robertmathews11@outlook.com
   orcid: https://orcid.org/0009-0001-8937-1451
+preferred-citation:
+  type: manual
+  title: 'totoInferno: Cluster Filtering of Weakly Correlated Peripheral Genes'
+  authors:
+  - family-names: Mathews
+    given-names: Robert
+    orcid: https://orcid.org/0009-0001-8937-1451
+    email: robertmathews11@outlook.com
+  - family-names: Sarver
+    given-names: Dylan
+    orcid: https://orcid.org/0009-0007-0362-8548
+  year: '2026'
+  doi: 10.5281/zenodo.25105702
+  url: https://github.com/robertmathews11/totoInferno
 repository-code: https://github.com/robertmathews11/totoInferno
 url: https://github.com/robertmathews11/totoInferno
 contact:
